@@ -10,7 +10,7 @@ Can a model identify tumor tissue in the center of a lymph node image? We compar
 |---|---|
 | Lidiya Abreham | GSR0098/19 |
 | Nafiyad Menberu | GSR0117/19 |
-| Rediet Seleshi Tsega | GSR0225/19 |
+| Rediet Seleshi  | GSR0225/19 |
 | Nebiyu Yonas | GSR0238/19 |
 
 ## Dataset and experimental design
